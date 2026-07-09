@@ -1,5 +1,4 @@
 # Momentum Factor Optimization
-# Finominal Quant Challenge – Junior Quantitative Role Assessment
 
 ---
 
